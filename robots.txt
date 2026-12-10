@@ -1,0 +1,6 @@
+# All crawlers are welcome, including AI and LLM crawlers
+# (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot and others).
+User-agent: *
+Allow: /
+
+Sitemap: https://marcbravin.ch/sitemap.xml
