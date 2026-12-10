@@ -1,0 +1,37 @@
+# Dr. Marc Bravin
+
+> Marc Bravin is CTO and Co-Founder of Gopf AG, an AI-powered competitive intelligence platform for B2B companies, and Lecturer for Artificial Intelligence at the Lucerne University of Applied Sciences and Arts (HSLU). He is an AI researcher based in Lucerne, Switzerland, with a PhD (summa cum laude) from the University of Lucerne on multimodal machine learning for consumer insights.
+
+Key facts:
+
+- Current roles: CTO & Co-Founder at Gopf AG (since February 2023); Lecturer for Artificial Intelligence and Deputy Head of the Digital Business Lab at HSLU (since April 2025).
+- Education: PhD in Algorithmic Marketing / Business Administration, University of Lucerne (2021–2025, summa cum laude, advisor Prof. Reto Hofstetter); MSc in Engineering (Data Science) and BSc in Computer Science, HSLU.
+- Research areas: multimodal machine learning, video analytics, NLP, computer vision, generative AI and human creativity, agentic AI.
+- Best-known publication: "How Closely Should You Follow a Trend? Atypicality and Engagement on Social Media", Journal of Marketing, 90(5), 187–204 (2026), with M. Clegg, R. Hofstetter, M. Pouly and J. Berger. It analyses 85,000+ TikTok videos and finds that atypical trend videos receive more engagement, especially as trends mature.
+- Other known work: co-author of the Swiss AI Jobs Report (2025, 2026) with HSLU; the first AI-brewed beer in Switzerland ("Deeper", 2020); AI-generated Christmas cookie recipes with Betty Bossi (2021); US patent US11809662B2.
+- Teaching at HSLU: Deep Learning, Machine Learning Operations, Prompt Engineering, Applied AI Project, AI Challenge.
+- Media: interviewed by SRF Kassensturz, SRF News Plus, Die Welt, Luzerner Zeitung; work covered by Communications of the ACM.
+- Languages of the site: English. Location: Lucerne, Switzerland.
+
+## Pages
+
+- [About](https://marcbravin.ch/): Short biography, focus areas and recent highlights
+- [Work Experience](https://marcbravin.ch/work.html): Full career and education timeline, from software engineering apprenticeship at Pilatus Aircraft to CTO and lecturer
+- [Research & Talks](https://marcbravin.ch/research.html): Journal articles, peer-reviewed conference papers, invited talks, patent and teaching
+- [Projects](https://marcbravin.ch/projects.html): Gopf AG, Swiss AI Jobs Report, TikTok multimodal video analytics (MUVID), AI beer brewing, Eventfrog recommender systems and student theses
+- [Press & Awards](https://marcbravin.ch/press.html): TV, radio and print coverage, and awards
+- [Contact](https://marcbravin.ch/contact.html): Email and LinkedIn for research, consulting and speaking enquiries
+
+## Selected publications
+
+- [How Closely Should You Follow a Trend? Atypicality and Engagement on Social Media](https://doi.org/10.1177/00222429261466668): Journal of Marketing, 2026
+- [Minimal Hand Pose Estimation for Touchable Projector-Depth Systems](https://ieeexplore.ieee.org/abstract/document/9911964): 9th Swiss Conference on Data Science, IEEE, 2022
+- [Towards Crafting Beer with Artificial Intelligence](https://ieeexplore.ieee.org/document/9474588): 8th Swiss Conference on Data Science, IEEE, 2021
+- [Automated Smartification of Notices to Airmen](https://ieeexplore.ieee.org/abstract/document/9145021): 7th Swiss Conference on Data Science, IEEE, 2020
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/marc-bravin): Professional profile
+- [Gopf AG](https://gopf.com): Company website
+- [Deep Learning Lab](https://deeplearning-lab.ch/): Course site for the HSLU Deep Learning module
+- [MLOps Lab](https://mlops-lab.ch/): Course site for the HSLU Machine Learning Operations module
